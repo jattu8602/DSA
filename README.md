@@ -7,5 +7,5 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Rank / Score |
 | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/chaurasiyanitesh/) | 354 | 161 | 166 | 27 | #407,871 |
+| [LeetCode](https://leetcode.com/u/chaurasiyanitesh/) | 354 | 161 | 166 | 27 | #407,796 |
 <!-- COMMITDSA_END -->
