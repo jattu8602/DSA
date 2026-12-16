@@ -15,7 +15,9 @@ class Solution {
             }
             
         }
-        return set.iterator().next();
+        Iterator<Integer> it = set.iterator();
+        return it.next();
+        // return set.iterator().next();
 
 
         // using xor;
