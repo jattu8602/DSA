@@ -1,0 +1,26 @@
+/**
+ * Problem Link : https://leetcode.com/problems/single-number/
+ * Platform     : LeetCode
+ * Difficulty   : Easy
+ */
+
+class Solution {
+    public int singleNumber(int[] nums) {
+        // using xor;
+        // using hashmap : increment value and return the asnwer using entryset iteration 
+        // and using 2 for loops 
+
+
+        int xor = nums[0];
+        for(int i = 1 ; i<nums.length;i++){
+            xor^=nums[i];
+        }
+        return xor;
+
+
+
+
+
+
+    }
+}
